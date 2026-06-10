@@ -25,12 +25,7 @@ These aren't API wrappers. Each project solves a real engineering problem with m
 | P3 | [**Contrastive Embedding Fine-Tuning**](https://github.com/rubsj/ai-contrastive-embedding-finetuning) | LoRA hit 96.2% of full fine-tune with 0.32% parameters | Spearman -0.22 → +0.85 · AUC-ROC 0.993 | Python · Sentence-Transformers · PEFT/LoRA |
 | P4 | [**AI Resume Coach**](https://github.com/rubsj/ai-resume-coach) | Template choice is statistically significant for scoring | Chi² = 32.74 (p<0.001) · 532 tests · 99% coverage | Python · OpenAI · ChromaDB · FastAPI |
 | P5 | [**ShopTalk Knowledge Agent**](https://github.com/rubsj/ai-shoptalk-knowledge-agent) | First-principles RAG (no LangChain). Heading-aware chunking dominated 46 configs | NDCG@5 0.896 · Judge 4.77/5.0 · 627 tests | Python · FAISS · LiteLLM · Cohere · Ollama |
-
-### 🔨 In Progress
-
-| # | Project | What It Does | Stack |
-|---|---------|-------------|-------|
-| P6 | [**Digital Writing Clone**](https://github.com/rubsj/ai-digital-clone) | Multi-agent writing style clone with CrewAI | Python · CrewAI · OpenAI · Sentence-Transformers |
+| P6 | [**Torvalds Digital Clone**](https://github.com/rubsj/ai-digital-clone) | Deliberate LLM-vs-deterministic split (3 agents + 4 components) with a verified style loop | 78.6% Torvalds / 81.0% KH (3-pass) · 0 OOD hallucinations · 534 tests | Python · CrewAI · HHEM-2.1-Open · FAISS · Cohere |
 
 **🗓️ Up Next:** P7–P9 covering feedback intelligence, Jira automation, and DevOps root-cause analysis. See the [full roadmap](https://github.com/rubsj/ai-portfolio).
 
